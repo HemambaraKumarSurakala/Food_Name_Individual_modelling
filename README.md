@@ -1,6 +1,3 @@
-Below is a **clean, beginner-friendly README** you can directly use for your **Food Name Prediction ML program** (Jupyter Notebook / Python project).
-
-You may copy-paste this into a `README.md` file.
 
 ---
 
@@ -176,7 +173,4 @@ These metrics help understand **model performance and reliability**.
 
 1. Open `Food_Name_Individual_modelling.ipynb`
 2. Run all cells in sequence
-3. Ensure required libraries are installed:
-
-ence Enthusiast
-Just tell me 😊
+3. Ensure required libraries are installed
